@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITLE}} | My Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">MyGuide</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="#content">Guides</a>
+        <a href="#footer">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>{{TITLE}}</h1>
+      <p class="subtitle">{{SUBTITLE}}</p>
+    </section>
+    <article id="content" class="card">
+      <p>{{BODY_CONTENT}}</p>
+      <div class="price-box">Estimated Cost: <strong>{{PRICE}}</strong></div>
+    </article>
+  </main>
+  <footer id="footer">
+    <div class="container">
+      <p>© 2026 MyGuide · All rights reserved</p>
+      <p class="legal-links">Legal Notice · Privacy Policy · Cookie Policy</p>
+    </div>
+  </footer>
+  <div id="cookie-bar" class="cookie-banner">
+    <span>We use cookies to improve your browsing experience.</span>
+    <button onclick="document.getElementById('cookie-bar').style.display='none'">Accept</button>
+  </div>
+</body>
+</html>
